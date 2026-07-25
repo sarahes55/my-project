@@ -16,8 +16,8 @@ This repository contains a Python-based pipeline for automated estimation of car
 
 ## Cardiac Geometry and Simpson's Biplane Method
 
-![Simpson Pipeline](images\anatomy&simpson-patient0021.png)
-![Simpson Pipeline](images\anatomy&simpson-patient0052.png)
+![Simpson Pipeline](images/anatomy-simpson-patient0021.png)
+![Simpson Pipeline](images/anatomy-simpson-patient0052.png)
 
 Automatic detection of the left ventricular contour, apex, mitral valve, long axis, and Simpson's Biplane disks.
 
@@ -25,8 +25,8 @@ Automatic detection of the left ventricular contour, apex, mitral valve, long ax
 
 ## Global Longitudinal Strain (GLS)
 
-![GLS](images\gls-patient0021.png)
-![GLS](images\gls-patient0052.png)
+![GLS](images/gls-patient0021.png)
+![GLS](images/gls-patient0052.png)
 Registration of ED and ES myocardial contours for GLS estimation.
 
 ---
@@ -34,14 +34,14 @@ Registration of ED and ES myocardial contours for GLS estimation.
 
 ## Statistical Analysis
 
-![Statistics](images\validation-ef.png)
-![Statistics](images\validation-gls.png)
+![Statistics](images/validation-ef.png)
+![Statistics](images/validation-gls.png)
 
 ---
 
 ## Output
 
-![output](images\data.png)
+![output](images/data.png)
 
 ---
 
